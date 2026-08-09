@@ -1,0 +1,16 @@
+{
+  "name": "charle-chatbot-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Charle backend: Express + SQLite + Google Gemini API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --env-file=.env src/index.js",
+    "dev": "node --env-file=.env --watch src/index.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "better-sqlite3": "^13.0.3",
+    "express": "^5.2.1"
+  }
+}
